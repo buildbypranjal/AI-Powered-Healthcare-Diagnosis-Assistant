@@ -1,0 +1,14 @@
+Fever,Cough,Headache,Fatigue,BodyPain,Disease
+1,1,1,1,1,Flu
+1,1,0,1,0,Cold
+0,0,1,1,1,Migraine
+1,0,1,0,1,Dengue
+0,1,0,1,0,Allergy
+1,1,1,0,1,Covid
+0,0,0,1,1,Stress
+1,0,0,1,0,Typhoid
+0,1,1,0,0,Sinusitis
+1,1,0,0,1,Pneumonia
+0,0,1,0,1,Migraine
+1,0,1,1,1,Dengue
+0,0,0,0,0,Healthy
